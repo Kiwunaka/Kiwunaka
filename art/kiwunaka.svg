@@ -4,6 +4,7 @@
 <style>
 @media (max-width: 520px) {
   #stack { transform: translate(80px,214px) scale(1.23) }
+  #coil { stroke-width: 2.7 }
 }
 @media (prefers-reduced-motion: no-preference) {
   #coil { animation: turn 18s linear infinite }

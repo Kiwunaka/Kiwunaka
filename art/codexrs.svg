@@ -8,8 +8,8 @@
   .arrow {stroke:#9bada9}
 }
 @media (max-width: 154px) {
-  .symbol {transform:translate(56.5px,1px) scale(1.12)}
-  .title {transform:translate(112.5px,156px) scale(1.27)}
+  .symbol {transform:translate(54px,1px) scale(1.17)}
+  .title {transform:translate(112.5px,159px) scale(1.48)}
   .caption {transform:translate(10px) scale(.23)}
   .arrow {display:none}
 }
