@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="172" viewBox="0 0 225 172">
+<title>CCM — Codex Context Manager</title>
+<style>
+.caption {fill:#20282e}
+.arrow {stroke:#6c7880}
+@media (prefers-color-scheme:dark) {
+  .caption {fill:#f1f7f5}
+  .arrow {stroke:#9bada9}
+}
+@media (max-width:154px) {
+  .symbol {transform:translate(54px,1px) scale(1.17)}
+  .title {transform:translate(112.5px,159px) scale(1.48)}
+  .arrow {display:none}
+}
+</style>
+<defs>
+  <linearGradient id="bg" x2=".25" y2="1"><stop stop-color="#244754"/><stop offset="1" stop-color="#081624"/></linearGradient>
+  <linearGradient id="mint" x2=".45" y2="1"><stop stop-color="#aeffea"/><stop offset="1" stop-color="#43dcb1"/></linearGradient>
+</defs>
+<g class="symbol" transform="translate(68.5 13) scale(.88)">
+ <rect x=".5" y=".5" width="99" height="99" rx="26" fill="url(#bg)" stroke="#668487"/>
+ <g fill="none" stroke-width="8.5" transform="translate(50 50)">
+  <path d="M23 21A31 31 0 1 1 23 -21" stroke="url(#mint)"/>
+  <path d="M13 12A17.7 17.7 0 1 1 11 -14" stroke="white"/>
+  <circle cx="21" r="5" fill="#73e1c1"/>
+ </g>
+</g>
+<g class="title" transform="translate(112.5 140)">
+ <text class="caption" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700">CCM</text>
+ <path d="M0 11L11 0M2 0H11V9" transform="translate(33 -14)" class="arrow" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+</svg>
